@@ -4,28 +4,33 @@
     <meta charset="UTF-8">
     <title>Trường THPT Nguyễn Văn Trỗi - Nhóm 1 Lớp 12C1</title>
     <style>
-        nav {
+       .thanh-menu {
             background-color: #151b8d;
-            text-align: center;
-            padding: 10px 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-top: 2px solid #ffeb3b;
+            border-bottom: 2px solid #0d1261;
             position: sticky;
             top: 0;
             z-index: 100;
         }
-        nav button {
-            background-color: transparent;
+        .thanh-menu a {
             color: white;
-            border: none;
-            padding: 10px 18px;
+            text-decoration: none;
+            padding: 12px 26px;
             font-size: 16px;
             font-weight: bold;
+            border-right: 1px solid rgba(255, 255, 255, 0.35);
             cursor: pointer;
-            margin: 3px 5px;
-            border-radius: 5px;
+            transition: 0.2s;
         }
-        nav button:hover, nav button.active {
-            background-color: #ffeb3b;
-            color: #151b8d;
+        .thanh-menu a:first-child {
+            border-left: 1px solid rgba(255, 255, 255, 0.35);
+        }
+        .thanh-menu a:hover, .thanh-menu a.dang-chon {
+            background-color: #283593;
+            color: #ffeb3b;
         }
     </style>
 </head>
