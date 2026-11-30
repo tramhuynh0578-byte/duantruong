@@ -3,12 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <title>Trường THPT Nguyễn Văn Trỗi - Nhóm 1 Lớp 12C1</title>
+<style>
+    html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+
+   .thanh-menu {
+    background-color: #13315c; 
+    list-style-type: none;
+    margin: 0;
+    padding: 0 20px;
+    display: flex; 
+    align-items: center;
+    height: 50px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .thanh-menu li {
+    margin-right: 10px;
+  }
+
+ 
+  .thanh-menu li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 10px 18px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;    
+    border-radius: 5px; 
+    transition: 0.3s;
+  }
+
+   .thanh-menu li a:hover,
+  .thanh-menu li a.active {
+    background-color: white;
+    color: #0b4f75;
+  }
+
+  
+  .noi-dung {
+    height: 600px; 
+    padding: 30px;
+    border-bottom: 1px solid #ccc;
+  }
+</style>
 </head>
 <body>
     <header style="margin: 0; padding: 0"; weidth="100%">
         <img src="ảnh/đầu trang.jpg" alt="Dự án Website Trường THPT Nguyễn Văn Trỗi - Nhóm 1 Lớp 12C1">
     </header>
-<div style="width: 85%; margin: 20px auto; font-family: Arial, sans-serif; line-height: 1.6;">
+    <ul class="thanh-menu">
+    <li><a href="#gioithieu" class="active">Giới thiệu</a></li>
+    <li><a href="#giaoduc">Giáo dục</a></li>
+    <li><a href="#ngoaikhoa">Ngoại khoá</a></li>
+    <li><a href="#thuvien">Thư viện</a></li>
+  </ul>
+<div id="gioithieu" class="noidung" style="width: 85%; margin: 20px auto; font-family: Arial, sans-serif; line-height: 1.6;">
     <h1 style="color: #151b8d;">I. Giới thiệu</h1>
 
         <p align="justify">
@@ -24,7 +82,7 @@
 </p>
         <p align="center"><i> Bảng hiệu Trường THPT Nguyễn Văn Trỗi</i></p>
 </div>
-<div style="width: 85%; margin: 30px auto; font-family: Arial, sans-serif; line-height: 1.6;">
+<div id="giaoduc" class="noidung" style="width: 85%; margin: 30px auto; font-family: Arial, sans-serif; line-height: 1.6;">
 
     <h1 style="color: #151b8d; margin-bottom: 10px;">II. Hoạt động dạy học</h1>
 <h2 style="margin-top: 0; margin-bottom: 10px;">
@@ -166,7 +224,7 @@
     </p>
 </div>
 
-<div style="width: 85%; margin: 25px auto; font-family: Arial, sans-serif; line-height: 1.6;">
+<div id="ngoaikhoa" class="noidung" style="width: 85%; margin: 25px auto; font-family: Arial, sans-serif; line-height: 1.6;">
     <h1 style="color: #151b8d; margin-bottom: 10px;">III. Hoạt động ngoại khoá</h1>
     <h3 style="margin-top: 0; margin-bottom: 10px;">
         RỘN RÀNG HOẠT ĐỘNG NGOẠI KHÓA CHÀO MỪNG 44 NĂM NGÀY NHÀ GIÁO VIỆT NAM (20/11/1982 – 20/11/2026)
@@ -214,7 +272,7 @@
         <img src="ảnh/xe 2.jpg" alt="Học sinh thực hành lái xe an toàn" width="49%">
     </p>
 </div>
-<div style="width: 85%; margin: 30px auto; font-family: Arial, sans-serif; line-height: 1.6;">
+<div id="thuvien" class="noidung" style="width: 85%; margin: 30px auto; font-family: Arial, sans-serif; line-height: 1.6;">
     <h1 style="color: #151b8d; margin-bottom: 10px;">IV. Thư viện trường</h1>
         Thư viện số phục vụ giáo viên và học sinh:<br>
         <a href="https://thpt-nguyenvantroi.lamdong.dlib.vn/gioi-thieu">
